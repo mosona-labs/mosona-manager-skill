@@ -9,6 +9,12 @@ An AI Agent Skill and zero-dependency Python 3 CLI for operating [Mosona Manager
 - [references/api-reference.md](./references/api-reference.md) — Full endpoint, scope, parameter, and alert configuration reference.
 - [tests/test_mosona_cli.py](./tests/test_mosona_cli.py) — Unit tests for all CLI subcommands and API contracts.
 
+## Install Skill
+
+```
+npx skills add mosona-labs/mosona-manager-skill
+```
+
 ## Quick Start
 
 ```bash
